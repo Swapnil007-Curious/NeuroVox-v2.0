@@ -108,13 +108,14 @@ Device name: `NeuroVox-v2`
 
 Two part snap fit, no screws holding the halves together (four M2 screws just hold the PCB to standoffs inside the top shell).
 
-| File | Size | Notes |
-|---|---|---|
-| `TOP.stl` | 224 x 54 x 10mm | rigid shell, cutouts for USB-C, programming header, speaker grille, LED window, buzzer, vent slots, antenna window thinned to 1mm |
-| `BOTTOM.stl` | 224 x 94.4 x 9.8mm | the skin side, strap wings stick out 20mm each side, cable clips for the electrode leads, battery bay |
-| `FULL.stl` | 224 x 94.4 x 16mm | both halves together, for viewing. It isn't watertight because two meshes are combined, that's expected |
+| File | Size | Notes | Link |
+|---|---|---|---|
+| `TOP.stl` | 224 x 54 x 10mm | rigid shell, cutouts for USB-C, programming header, speaker grille, LED window, buzzer, vent slots, antenna window thinned to 1mm | https://cad.onshape.com/documents/926548c09edfd91c8e96c468 |
+| `BOTTOM.stl` | 224 x 94.4 x 9.8mm | the skin side, strap wings stick out 20mm each side, cable clips for the electrode leads, battery bay | https://cad.onshape.com/documents/4412b4836a652c266493bbd0 |
+| `FULL.stl` | 224 x 94.4 x 16mm | both halves together, for viewing. It isn't watertight because two meshes are combined, that's expected | https://cad.onshape.com/documents/c3f4476b2941f3de61a8db33 |
 
 0.3mm interference lip, four alignment pegs. So the full width with strap wings is about 94mm, not 54mm, keep that in mind.
+
 
 **Print it in:** PETG for the top (ABS warps badly at 224mm long on an open printer), TPU 95A for the bottom since it sits on skin for hours and the strap wings need to flex. Don't use PLA, it gets soft around 60C and tacky against skin.
 

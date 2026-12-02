@@ -187,10 +187,3 @@ Not done yet:
 NeuroVox is a student research project. It isn't certified or clinically validated, and it shouldn't replace an AAC device a clinician has prescribed or be the only way someone calls for help in an emergency. If you're a caregiver please stay involved and don't rely only on what the band says.
 
 ---
-
-## Links
-
-- Main repo: https://github.com/Swapnil007-Curious/NeuroVox-v2.0
-- CAD: https://github.com/Swapnil007-Curious/NeuroVox-v2.0/tree/main/CAD
-- PCB: https://github.com/Swapnil007-Curious/NeuroVox-v2.0/tree/main/PCB
-- Firmware: https://github.com/Swapnil007-Curious/NeuroVox-v2.0/tree/main/FIRMWARE
